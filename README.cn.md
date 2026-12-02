@@ -26,12 +26,12 @@ x install grpcurl
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.2 / 10**
+总评分: **5.8 / 10**
 
 评分最低的几项:
 
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **Security-Policy** (0/10) — security policy file not detected
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## 源代码
@@ -58,12 +58,12 @@ x install grpcurl
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 2 | 1 | 1 | 0 | 1 |
-| last60d | 2026-10-02 | 0 | 3 | 3 | 1 | 1 | 3 |
-| 90d | 2026-09-02 | 0 | 3 | 5 | 1 | 2 | 3 |
-| last180d | 2026-06-04 | 1 | 16 | 5 | 5 | 4 | 16 |
-| 360d | 2025-12-06 | 1 | 22 | 5 | 14 | 9 | 22 |
-| last720d | 2024-12-11 | 2 | 42 | 5 | 20 | 17 | 43 |
+| 30d | 2026-11-02 | 0 | 1 | 1 | 1 | 0 | 1 |
+| last60d | 2026-10-03 | 0 | 3 | 3 | 1 | 1 | 3 |
+| 90d | 2026-09-03 | 0 | 3 | 5 | 1 | 2 | 3 |
+| last180d | 2026-06-05 | 1 | 16 | 5 | 5 | 4 | 16 |
+| 360d | 2025-12-07 | 1 | 22 | 5 | 14 | 9 | 22 |
+| last720d | 2024-12-12 | 2 | 42 | 5 | 20 | 17 | 43 |
 
 ## Release 资产
 
@@ -109,4 +109,4 @@ grpcurl 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T17:07:38Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:23:45Z._
