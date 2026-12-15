@@ -99,23 +99,6 @@
   licenses:
     - MIT
 - repo: fedora_40
-  subrepo: release
-  srcname: grpcurl
-  binnames:
-    - grpcurl
-    - golang-github-fullstorydev-grpcurl-devel
-    - grpcurl-debuginfo
-    - grpcurl-debugsource
-  visiblename: grpcurl
-  version: 1.8.7
-  origversion: 1.8.7-3.fc38
-  status: legacy
-  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_40
   subrepo: updates
   srcname: grpcurl
   binnames:
@@ -131,7 +114,7 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_40
   subrepo: release
   srcname: grpcurl
   binnames:
@@ -164,20 +147,21 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
-- repo: fedora_42
+- repo: fedora_41
   subrepo: release
   srcname: grpcurl
   binnames:
     - grpcurl
+    - golang-github-fullstorydev-grpcurl-devel
     - grpcurl-debuginfo
     - grpcurl-debugsource
   visiblename: grpcurl
-  version: 1.9.2
-  origversion: 1.9.2-2.fc42
+  version: 1.8.7
+  origversion: 1.8.7-3.fc38
   status: legacy
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
-    - Apache-2.0 AND BSD-3-Clause AND MIT
+    - MIT
   categories:
     - Unspecified
 - repo: fedora_42
@@ -196,17 +180,17 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
-- repo: fedora_43
-  subrepo: updates
+- repo: fedora_42
+  subrepo: release
   srcname: grpcurl
   binnames:
     - grpcurl
     - grpcurl-debuginfo
     - grpcurl-debugsource
   visiblename: grpcurl
-  version: 1.9.4
-  origversion: 1.9.4-1.fc43
-  status: newest
+  version: 1.9.2
+  origversion: 1.9.2-2.fc42
+  status: legacy
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT
@@ -228,7 +212,7 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
-- repo: fedora_44
+- repo: fedora_43
   subrepo: updates
   srcname: grpcurl
   binnames:
@@ -237,7 +221,7 @@
     - grpcurl-debugsource
   visiblename: grpcurl
   version: 1.9.4
-  origversion: 1.9.4-1.fc44
+  origversion: 1.9.4-1.fc43
   status: newest
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
@@ -255,6 +239,22 @@
   version: 1.9.3
   origversion: 1.9.3-8.fc44
   status: legacy
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  licenses:
+    - Apache-2.0 AND BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: updates
+  srcname: grpcurl
+  binnames:
+    - grpcurl
+    - grpcurl-debuginfo
+    - grpcurl-debugsource
+  visiblename: grpcurl
+  version: 1.9.4
+  origversion: 1.9.4-1.fc44
+  status: newest
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT
@@ -357,6 +357,16 @@
     - MIT
   categories:
     - net-misc
+- repo: termux
+  srcname: grpcurl
+  binname: grpcurl
+  visiblename: grpcurl
+  version: 1.9.4
+  origversion: null
+  status: newest
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  maintainers:
+    - termux@github
 - repo: macports
   srcname: devel/grpcurl
   binname: grpcurl
@@ -465,7 +475,7 @@
   binname: grpcurl
   visiblename: net/grpcurl
   version: 1.9.1
-  origversion: 1.9.1nb22
+  origversion: 1.9.1nb23
   status: outdated
   summary: Command-line tool that lets you interact with gRPC servers
   maintainers:
@@ -503,16 +513,6 @@
     - slackbuilds@dscp.org
   categories:
     - network
-- repo: termux
-  srcname: grpcurl
-  binname: grpcurl
-  visiblename: grpcurl
-  version: 1.9.4
-  origversion: null
-  status: newest
-  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
-  maintainers:
-    - termux@github
 - repo: void_x86_64
   subrepo: x86_64
   srcname: grpcurl
