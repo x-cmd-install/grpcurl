@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,906 · **Forks**: 588 · **Open issues**: 284 · **Contributors**: 73
+- **Stars**: 12,910 · **Forks**: 589 · **Open issues**: 284 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 230 · **Open PRs**: 15 · **Closed issues**: 177 · **Open issues**: 107 · **Commits**: 254
+- **Releases**: 28 · **Merged PRs**: 230 · **Open PRs**: 14 · **Closed issues**: 177 · **Open issues**: 107 · **Commits**: 254
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 2 | 2 | 1 | 1 | 2 |
-| 90d | 2026-09-15 | 0 | 3 | 4 | 1 | 1 | 3 |
-| last180d | 2026-06-17 | 1 | 13 | 6 | 2 | 4 | 13 |
-| 360d | 2025-12-19 | 1 | 22 | 6 | 14 | 9 | 22 |
-| last720d | 2024-12-24 | 2 | 41 | 6 | 20 | 17 | 43 |
+| 30d | 2026-11-15 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 2 | 1 | 1 | 1 | 2 |
+| 90d | 2026-09-16 | 0 | 3 | 3 | 1 | 1 | 3 |
+| last180d | 2026-06-18 | 1 | 13 | 5 | 2 | 4 | 13 |
+| 360d | 2025-12-20 | 1 | 22 | 5 | 14 | 9 | 22 |
+| last720d | 2024-12-25 | 2 | 41 | 5 | 20 | 17 | 43 |
 
 ## Release assets
 
@@ -100,6 +100,18 @@ Lowest-scoring checks:
 | [grpcurl_1.9.4_windows_x86_32.zip](https://github.com/fullstorydev/grpcurl/releases/download/v1.9.4/grpcurl_1.9.4_windows_x86_32.zip) | 9.3 MiB | `native/win/x64` |
 | [grpcurl_1.9.4_windows_x86_64.zip](https://github.com/fullstorydev/grpcurl/releases/download/v1.9.4/grpcurl_1.9.4_windows_x86_64.zip) | 9.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **41** distros on [repology.org](https://repology.org/project/grpcurl). **17** are ✅ on the latest upstream release, **18** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.9.4` | ✅ latest |
+| Fedora rawhide | `1.9.4` | ✅ latest |
+| Nix unstable | `1.9.4` | ✅ latest |
+| Void | `1.9.4` | ✅ latest |
+| Alpine edge | `1.9.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for grpcurl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `grpcurl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -109,4 +121,4 @@ Install metadata for grpcurl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:38:45Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:06:59Z._
