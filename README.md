@@ -14,11 +14,11 @@ x install grpcurl
 
 ## Code insight
 
-Total: **9,634** lines of code across **37** files in the top 5 languages.
+Total: **10,174** lines of code across **41** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 9,161 | 887 | 1,272 | 26 |
+| Go | 9,701 | 984 | 1,332 | 30 |
 | Protobuf | 264 | 142 | 74 | 6 |
 | Sh | 86 | 34 | 32 | 3 |
 | Makefile | 53 | 7 | 14 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.9.4` (2026-08-31)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-22
 - **Assets in release**: 30
 
 ## Popularity
 
-- **Stars**: 12,911 · **Forks**: 590 · **Open issues**: 284 · **Contributors**: 74
+- **Stars**: 12,911 · **Forks**: 589 · **Open issues**: 284 · **Contributors**: 76
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 231 · **Open PRs**: 16 · **Closed issues**: 177 · **Open issues**: 107 · **Commits**: 255
+- **Releases**: 28 · **Merged PRs**: 235 · **Open PRs**: 5 · **Closed issues**: 181 · **Open issues**: 103 · **Commits**: 260
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 3 | 0 | 0 | 1 |
-| last60d | 2026-10-23 | 0 | 3 | 3 | 1 | 0 | 3 |
-| 90d | 2026-09-23 | 0 | 4 | 5 | 1 | 1 | 4 |
-| last180d | 2026-06-25 | 1 | 14 | 7 | 2 | 4 | 14 |
-| 360d | 2025-12-27 | 1 | 23 | 7 | 14 | 9 | 23 |
-| last720d | 2025-01-01 | 2 | 42 | 7 | 20 | 17 | 44 |
+| 30d | 2026-11-23 | 0 | 2 | 5 | 0 | 0 | 6 |
+| last60d | 2026-10-24 | 0 | 4 | 5 | 1 | 0 | 8 |
+| 90d | 2026-09-24 | 0 | 6 | 5 | 1 | 1 | 9 |
+| last180d | 2026-06-26 | 1 | 17 | 5 | 2 | 4 | 19 |
+| 360d | 2025-12-28 | 1 | 26 | 5 | 15 | 8 | 28 |
+| last720d | 2025-01-02 | 2 | 45 | 5 | 21 | 16 | 49 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for grpcurl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:43:51Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:59:22Z._
