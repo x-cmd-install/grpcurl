@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,912 · **Forks**: 590 · **Open issues**: 284 · **Contributors**: 77
+- **Stars**: 12,912 · **Forks**: 591 · **Open issues**: 284 · **Contributors**: 77
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 238 · **Open PRs**: 3 · **Closed issues**: 182 · **Open issues**: 102 · **Commits**: 263
+- **Releases**: 28 · **Merged PRs**: 238 · **Open PRs**: 4 · **Closed issues**: 182 · **Open issues**: 102 · **Commits**: 263
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 5 | 3 | 0 | 0 | 9 |
-| last60d | 2026-10-29 | 0 | 7 | 3 | 1 | 0 | 10 |
-| 90d | 2026-09-29 | 0 | 9 | 3 | 1 | 1 | 12 |
-| last180d | 2026-07-01 | 1 | 20 | 3 | 2 | 4 | 21 |
-| 360d | 2026-01-02 | 1 | 29 | 3 | 15 | 8 | 31 |
-| last720d | 2025-01-07 | 2 | 48 | 3 | 21 | 16 | 52 |
+| 30d | 2026-11-29 | 0 | 5 | 4 | 0 | 0 | 9 |
+| last60d | 2026-10-30 | 0 | 7 | 4 | 1 | 0 | 10 |
+| 90d | 2026-09-30 | 0 | 9 | 4 | 1 | 1 | 12 |
+| last180d | 2026-07-02 | 1 | 20 | 4 | 2 | 4 | 21 |
+| 360d | 2026-01-03 | 1 | 29 | 4 | 15 | 8 | 31 |
+| last720d | 2025-01-08 | 2 | 48 | 4 | 21 | 16 | 52 |
 
 ## Release assets
 
@@ -109,4 +109,4 @@ Install metadata for grpcurl lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:17:45Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:00:44Z._
