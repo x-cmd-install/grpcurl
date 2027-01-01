@@ -11,6 +11,34 @@
     - folliekazetani@protonmail.com
   licenses:
     - MIT
+- repo: fedora_40
+  subrepo: release
+  srcname: grpcurl
+  binnames:
+    - grpcurl
+    - golang-github-fullstorydev-grpcurl-devel
+    - grpcurl-debuginfo
+    - grpcurl-debugsource
+  visiblename: grpcurl
+  version: 1.8.7
+  origversion: 1.8.7-3.fc38
+  status: legacy
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: nix_stable_24_11
+  srcname: grpcurl
+  visiblename: grpcurl
+  version: 1.9.1
+  origversion: null
+  status: outdated
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  maintainers:
+    - nikola@knezevic.co
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: grpcurl
   binnames:
@@ -82,7 +110,7 @@
   binname: grpcurl
   visiblename: grpcurl
   version: 1.9.3
-  origversion: 1.9.3-r10
+  origversion: 1.9.3-r11
   status: outdated
   summary: Cli tool for interacting with grpc servers
   licenses:
@@ -93,7 +121,7 @@
   binname: grpcurl-doc
   visiblename: grpcurl-doc
   version: 1.9.3
-  origversion: 1.9.3-r10
+  origversion: 1.9.3-r11
   status: outdated
   summary: Cli tool for interacting with grpc servers (documentation)
   licenses:
@@ -114,7 +142,7 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
-- repo: fedora_40
+- repo: fedora_41
   subrepo: release
   srcname: grpcurl
   binnames:
@@ -147,21 +175,20 @@
     - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
-- repo: fedora_41
+- repo: fedora_42
   subrepo: release
   srcname: grpcurl
   binnames:
     - grpcurl
-    - golang-github-fullstorydev-grpcurl-devel
     - grpcurl-debuginfo
     - grpcurl-debugsource
   visiblename: grpcurl
-  version: 1.8.7
-  origversion: 1.8.7-3.fc38
+  version: 1.9.2
+  origversion: 1.9.2-2.fc42
   status: legacy
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
-    - MIT
+    - Apache-2.0 AND BSD-3-Clause AND MIT
   categories:
     - Unspecified
 - repo: fedora_42
@@ -175,22 +202,6 @@
   version: 1.9.3
   origversion: 1.9.3-6.fc42
   status: outdated
-  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
-  licenses:
-    - Apache-2.0 AND BSD-3-Clause AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_42
-  subrepo: release
-  srcname: grpcurl
-  binnames:
-    - grpcurl
-    - grpcurl-debuginfo
-    - grpcurl-debugsource
-  visiblename: grpcurl
-  version: 1.9.2
-  origversion: 1.9.2-2.fc42
-  status: legacy
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT
@@ -229,22 +240,6 @@
   categories:
     - Unspecified
 - repo: fedora_44
-  subrepo: release
-  srcname: grpcurl
-  binnames:
-    - grpcurl
-    - grpcurl-debuginfo
-    - grpcurl-debugsource
-  visiblename: grpcurl
-  version: 1.9.3
-  origversion: 1.9.3-8.fc44
-  status: legacy
-  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
-  licenses:
-    - Apache-2.0 AND BSD-3-Clause AND MIT
-  categories:
-    - Unspecified
-- repo: fedora_44
   subrepo: updates
   srcname: grpcurl
   binnames:
@@ -255,6 +250,22 @@
   version: 1.9.4
   origversion: 1.9.4-1.fc44
   status: newest
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  licenses:
+    - Apache-2.0 AND BSD-3-Clause AND MIT
+  categories:
+    - Unspecified
+- repo: fedora_44
+  subrepo: release
+  srcname: grpcurl
+  binnames:
+    - grpcurl
+    - grpcurl-debuginfo
+    - grpcurl-debugsource
+  visiblename: grpcurl
+  version: 1.9.3
+  origversion: 1.9.3-8.fc44
+  status: legacy
   summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
   licenses:
     - Apache-2.0 AND BSD-3-Clause AND MIT
@@ -301,7 +312,7 @@
   status: outdated
   summary: Command-line tool that lets you interact with gRPC servers
   maintainers:
-    - nc@freebsd.org
+    - ports@freebsd.org
   categories:
     - net
 - repo: gentoo_ovl_guru
@@ -357,16 +368,6 @@
     - MIT
   categories:
     - net-misc
-- repo: termux
-  srcname: grpcurl
-  binname: grpcurl
-  visiblename: grpcurl
-  version: 1.9.4
-  origversion: null
-  status: newest
-  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
-  maintainers:
-    - termux@github
 - repo: macports
   srcname: devel/grpcurl
   binname: grpcurl
@@ -382,17 +383,6 @@
   categories:
     - devel
 - repo: nix_stable_24_05
-  srcname: grpcurl
-  visiblename: grpcurl
-  version: 1.9.1
-  origversion: null
-  status: outdated
-  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
-  maintainers:
-    - nikola@knezevic.co
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
   srcname: grpcurl
   visiblename: grpcurl
   version: 1.9.1
@@ -513,6 +503,41 @@
     - slackbuilds@dscp.org
   categories:
     - network
+- repo: termux
+  srcname: grpcurl
+  binname: grpcurl
+  visiblename: grpcurl
+  version: 1.9.4
+  origversion: null
+  status: newest
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  maintainers:
+    - termux@github
+- repo: vaur
+  srcname: grpcurl
+  binname: grpcurl
+  visiblename: grpcurl
+  version: 1.9.4
+  origversion: 1.9.4-2
+  status: newest
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  maintainers:
+    - codyps@aur
+    - yibe@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: grpcurl-bin
+  binname: grpcurl-bin
+  visiblename: grpcurl-bin
+  version: 1.9.4
+  origversion: 1.9.4-1
+  status: newest
+  summary: 'Like cURL, but for gRPC: Command-line tool for interacting with gRPC servers'
+  maintainers:
+    - rnbguy@aur
+  licenses:
+    - MIT
 - repo: void_x86_64
   subrepo: x86_64
   srcname: grpcurl
